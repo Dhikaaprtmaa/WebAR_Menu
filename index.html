@@ -1,0 +1,105 @@
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Menu AR — Pilih Menu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">Menu AR</h1>
+        <p class="tag">Pilih menu untuk memindai dan menampilkan AR</p>
+      </div>
+    </header>
+
+    <main class="container main">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Cari menu... (mis. Burger)" aria-label="Cari menu" />
+      </div>
+
+      <section class="grid" id="menuGrid" aria-live="polite">
+        <!-- Cards inserted statically for simplicity -->
+        <article class="card" tabindex="0" data-link="https://www.kivicube.com/face-scenes-beta/32odqnE1ffPJkPMnVmiXEOAO6QOL8q0p" aria-label="Burger — buka AR">
+          <div class="badge"><span class="dot"></span>Popular</div>
+          <div class="card-media burger">
+            <img src="assets/burger.jpg" alt="Burger" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Burger</h3>
+            <p>Rasakan AR Burger di depan mata Anda.</p>
+            <a class="btn" href="https://www.kivicube.com/face-scenes-beta/32odqnE1ffPJkPMnVmiXEOAO6QOL8q0p" target="_blank" rel="noopener">Buka AR</a>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0" data-link="https://www.kivicube.com/face-scenes-beta/yk86Q4GYIMV9OqUQNlJvHMEAM2By0Ft6" aria-label="Pizza — buka AR">
+          <div class="badge"><span class="dot"></span>Chef Pick</div>
+          <div class="card-media pizza">
+            <img src="assets/pizza.jpg" alt="Pizza" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Pizza</h3>
+            <p>Temukan topping interaktif melalui AR.</p>
+            <a class="btn" href="https://www.kivicube.com/face-scenes-beta/yk86Q4GYIMV9OqUQNlJvHMEAM2By0Ft6" target="_blank" rel="noopener">Buka AR</a>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0" data-link="https://www.kivicube.com/face-scenes-beta/q8oVdHhKVsSu5C1R1x9rmpmQuVvSoCO5" aria-label="Strawberry Cake — buka AR">
+          <div class="badge"><span class="dot"></span>New</div>
+          <div class="card-media cake">
+            <img src="assets/strawberry_cake.jpg" alt="Strawberry Cake" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Strawberry Cake</h3>
+            <p>Kue stroberi dengan efek AR manis.</p>
+            <a class="btn" href="https://www.kivicube.com/face-scenes-beta/q8oVdHhKVsSu5C1R1x9rmpmQuVvSoCO5" target="_blank" rel="noopener">Buka AR</a>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0" data-link="https://www.kivicube.com/face-scenes-beta/6wi5NMrsvPWbVLhjQwHXb9RXQPim0W4c" aria-label="Burrito — buka AR">
+          <div class="badge"><span class="dot"></span>Spicy</div>
+          <div class="card-media burrito">
+            <img src="assets/burrito.jpg" alt="Burrito" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Burrito</h3>
+            <p>Eksplorasi Burrito dalam ukuran nyata lewat AR.</p>
+            <a class="btn" href="https://www.kivicube.com/face-scenes-beta/6wi5NMrsvPWbVLhjQwHXb9RXQPim0W4c" target="_blank" rel="noopener">Buka AR</a>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0" data-link="https://www.kivicube.com/face-scenes-beta/AYMwz1pqvfXKfF5U5f7fcgAQy517Mteo" aria-label="Creamed Ice Coffee — buka AR">
+          <div class="badge"><span class="dot"></span>Cool</div>
+          <div class="card-media icecoffee">
+            <img src="assets/ice_coffee.jpg" alt="Creamed Ice Coffee" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Creamed Ice Coffee</h3>
+            <p>Minuman dingin dengan sentuhan AR.</p>
+            <a class="btn" href="https://www.kivicube.com/face-scenes-beta/AYMwz1pqvfXKfF5U5f7fcgAQy517Mteo" target="_blank" rel="noopener">Buka AR</a>
+          </div>
+        </article>
+
+        <article class="card" tabindex="0" data-link="https://www.kivicube.com/face-scenes-beta/xOhTz1ilV3jlvBwcxt3J2YtV0kKSgaTD" aria-label="Coffee Latte — buka AR">
+          <div class="badge"><span class="dot"></span>Warm</div>
+          <div class="card-media latte">
+            <img src="assets/coffee_latte.jpg" alt="Coffee Latte" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Coffee Latte</h3>
+            <p>Hangatkan hari Anda dengan latte interaktif.</p>
+            <a class="btn" href="https://www.kivicube.com/face-scenes-beta/xOhTz1ilV3jlvBwcxt3J2YtV0kKSgaTD" target="_blank" rel="noopener">Buka AR</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 Menu AR — Built for scan experience</div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
